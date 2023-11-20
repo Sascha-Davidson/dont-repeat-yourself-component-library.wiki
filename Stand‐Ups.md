@@ -1,4 +1,4 @@
-## Standup 20-11
+## Standup 20-11-2023
 
 Besproken punten:
 - Aan Milan (opdrachtgever) vragen welke links hij in de navigatiebalk wilt hebben.
