@@ -9,7 +9,7 @@ Voortgang:
 Iedereen heeft zijn component af of bijna af en de voortgang is gedocumenteerd in het projectboard. Komende week gaat iedereen zijn component refactoren en integreren. Deze componenten maken wij in onze eigen repo, dat zijn:
 * [Luuk - scoreboard](#)
 * [Ralph - Ad score page](#)
-* [Rosa - ](#)
+* [Rosa - Navigatie balk](#)
 * [Siem - Working search bar](#)
 * [Sascha - Formulier](#)
 
