@@ -37,4 +37,6 @@ Wanneer deze componenten klaar zijn gaan we deze in dit project samen voegen.
 - Mogelijk gezamenlijk aan tafel werken.
 - Betere planning, inclusief codeaanpak en het stellen van deadlines.
 
+### Presentatie
+De kampvuur sessie moeten we presenteren aan twee andere groepen + 1 docent. Tijdens Deze Presentaties maak ik (Sascha) notities om te zien hoe andere squads het doen en of ik in mijn groepje hier ook iets mee kunnen. Hieronder kan je zien welke notaties ik heb gemaakt:
 
