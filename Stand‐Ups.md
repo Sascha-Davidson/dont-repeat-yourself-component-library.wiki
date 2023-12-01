@@ -18,7 +18,7 @@ Wanneer deze componenten klaar zijn gaan we deze in dit project samen voegen.
 ## Kampvuursessie Sprint 16
 
 ### 1. Samenwerkingsevaluatie
-- **Problemen:** Slechte communicatie, gebrek aan pro-activiteit tijdens de opdracht, en onvoldoende aanwezigheid i.v.m ziekte.
+- Problemen: Slechte communicatie, gebrek aan pro-activiteit tijdens de opdracht, en onvoldoende aanwezigheid i.v.m ziekte.
 
 ### 2. Organisatie van de samenwerking
 - Niet goed georganiseerd. Het projectboard was goed ingericht, maar er was gebrek aan communicatie in de Teams-chat.
