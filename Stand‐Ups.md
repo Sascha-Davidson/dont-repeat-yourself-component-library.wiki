@@ -31,7 +31,7 @@ Wanneer deze componenten klaar zijn gaan we deze in dit project samen voegen.
 - **Sascha:** Verplaatste voltooide taken in het projectboard naar "Done".
 
 ### 5. Verbeterpunten voor volgende samenwerking
-- Vooraf taken aanmaken.
+- Betere rolverdeling.
 - Verbeterde communicatie.
 - Wekelijkse stand-up op een vaste tijd en datum.
 - Mogelijk gezamenlijk aan tafel werken.
